@@ -1,0 +1,2 @@
+n,scalar_sec_avg,numpy_sec_avg,speedup
+1000000,2.35,0.22,10.7
